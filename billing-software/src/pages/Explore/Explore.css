@@ -1,0 +1,50 @@
+.explore-container {
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    min-height: calc(100vh - 64px);
+    background: #0f172a;
+}
+
+/* LEFT */
+.explore-left {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* RIGHT */
+.explore-right {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* COMMON CARD */
+.panel-card {
+    background: #020617;
+    border-radius: 18px;
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+}
+
+/* TITLES */
+.panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #e5e7eb;
+    margin-bottom: 12px;
+}
+
+/* SCROLL BEHAVIOR */
+.items-panel {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.cart-items-panel {
+    flex: 1;
+    overflow-y: auto;
+}

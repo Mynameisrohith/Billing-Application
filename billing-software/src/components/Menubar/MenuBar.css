@@ -1,0 +1,113 @@
+/* ===== NAVBAR BASE ===== */
+.navbar {
+    background: linear-gradient(145deg, #020617, #020617);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(8px);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* BRAND */
+.navbar-brand img {
+    transition: transform 0.25s ease;
+}
+
+.navbar-brand:hover img {
+    transform: scale(1.05);
+}
+
+/* ===== NAV LINKS ===== */
+.navbar-nav .nav-link {
+    color: #cbd5f5 !important;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+    position: relative;
+}
+
+/* HOVER */
+.navbar-nav .nav-link:hover {
+    background: rgba(255, 255, 255, 0.06);
+    color: #ffffff !important;
+}
+
+/* ACTIVE LINK */
+.navbar-nav .nav-link.fw-bold {
+    background: rgba(234, 179, 8, 0.15);
+    color: #facc15 !important;
+}
+
+/* ACTIVE INDICATOR LINE */
+.navbar-nav .nav-link.fw-bold::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 24px;
+    height: 2px;
+    background: #facc15;
+    border-radius: 10px;
+}
+
+/* ===== PROFILE ===== */
+.navbar-nav .dropdown-toggle::after {
+    display: none;
+}
+
+.navbar-nav img {
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    transition: border-color 0.25s ease, transform 0.25s ease;
+}
+
+.navbar-nav img:hover {
+    border-color: #facc15;
+    transform: scale(1.05);
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown-menu {
+    background: #020617;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.6);
+    padding: 8px;
+    min-width: 180px;
+}
+
+.dropdown-item {
+    color: #e5e7eb;
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: all 0.25s ease;
+}
+
+.dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.dropdown-item.text-danger:hover {
+    background: rgba(239, 68, 68, 0.15);
+    color: #ef4444;
+}
+
+/* DIVIDER */
+.dropdown-divider {
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 991px) {
+    .navbar-nav .nav-link {
+        margin-bottom: 6px;
+    }
+
+    .navbar-nav .nav-link::after {
+        display: none;
+    }
+}

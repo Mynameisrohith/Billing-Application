@@ -1,0 +1,49 @@
+.customer-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Title */
+.customer-form-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ced4da;
+    margin-bottom: 4px;
+    letter-spacing: 0.4px;
+}
+
+/* Field */
+.customer-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.customer-field label {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #adb5bd;
+}
+
+/* Input */
+.customer-field input {
+    background-color: #1f2428;
+    border: 1px solid #495057;
+    color: #f8f9fa;
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: all 0.2s ease;
+}
+
+.customer-field input::placeholder {
+    color: #868e96;
+}
+
+.customer-field input:focus {
+    outline: none;
+    border-color: #ffc107;
+    box-shadow: 0 0 0 2px rgba(255, 193, 7, 0.15);
+    background-color: #1f2428;
+    color: #ffffff;
+}

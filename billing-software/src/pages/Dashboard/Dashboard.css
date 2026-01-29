@@ -1,0 +1,174 @@
+/* ===== PAGE WRAPPER ===== */
+.dashboard-wrapper {
+    padding: 24px;
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* ===== HEADER ===== */
+.dashboard-header {
+    margin-bottom: 28px;
+}
+
+.dashboard-header h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.dashboard-subtitle {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+/* ===== KPI GRID ===== */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+    margin-bottom: 32px;
+}
+
+.stats-card {
+    background: linear-gradient(145deg, #1e293b, #020617);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+}
+
+.stats-icon {
+    font-size: 32px;
+    padding: 14px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.stats-card.sales .stats-icon {
+    color: #22c55e;
+}
+
+.stats-card.orders .stats-icon {
+    color: #60a5fa;
+}
+
+.stats-content span {
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+.stats-content h3 {
+    margin-top: 4px;
+    font-size: 26px;
+}
+
+/* ===== CHART GRID ===== */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.chart-card {
+    background: #020617;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.chart-card h4 {
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* ===== RECENT ORDERS ===== */
+.recent-order-card {
+    background: #020617;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+.recent-order-card h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+/* ===== TABLE ===== */
+.orders-table-container {
+    overflow-x: auto;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table th {
+    font-size: 13px;
+    opacity: 0.7;
+    text-align: left;
+    padding-bottom: 10px;
+}
+
+.orders-table td {
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    font-size: 14px;
+}
+
+.orders-table tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.amount {
+    color: #22c55e;
+    font-weight: 600;
+}
+
+/* ===== BADGES ===== */
+.payment-chip,
+.status-chip {
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.payment-chip.cash {
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+}
+
+.payment-chip.upi {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+}
+
+.status-chip.completed {
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+}
+
+/* ===== STATES ===== */
+.dashboard-loading,
+.dashboard-error {
+    padding: 40px;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .stats-grid,
+    .chart-grid {
+        grid-template-columns: 1fr;
+    }
+}

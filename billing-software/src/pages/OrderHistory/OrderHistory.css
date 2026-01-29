@@ -1,0 +1,145 @@
+.order-history-page {
+    padding: 24px;
+    min-height: 100vh;
+    background: #0f172a;
+    color: #e5e7eb;
+}
+
+/* HEADER */
+.order-history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.order-history-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.order-history-header p {
+    margin: 4px 0 0;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.orders-count {
+    background: rgba(255, 255, 255, 0.08);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* TABLE WRAPPER */
+.order-table-wrapper {
+    background: #020617;
+    border-radius: 16px;
+    padding: 14px 18px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    overflow-x: auto;
+}
+
+/* TABLE */
+.order-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.order-table thead {
+    position: sticky;
+    top: 0;
+    background: #020617;
+    z-index: 1;
+}
+
+.order-table th {
+    text-align: left;
+    padding: 12px 0;
+    font-size: 13px;
+    font-weight: 500;
+    opacity: 0.65;
+}
+
+.order-table td {
+    padding: 14px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    font-size: 14px;
+}
+
+.order-table tr:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+/* COLUMNS */
+.order-id {
+    font-weight: 600;
+    color: #93c5fd;
+}
+
+.items-column {
+    max-width: 260px;
+    font-size: 13px;
+    opacity: 0.85;
+}
+
+.amount {
+    font-weight: 600;
+    color: #22c55e;
+}
+
+.date {
+    font-size: 13px;
+    opacity: 0.75;
+}
+
+/* PILLS */
+.payment-pill,
+.status-pill {
+    display: inline-block;
+    padding: 5px 12px;
+    font-size: 12px;
+    border-radius: 999px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+/* PAYMENT */
+.payment-pill.cash {
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+}
+
+.payment-pill.upi {
+    background: rgba(59, 130, 246, 0.15);
+    color: #60a5fa;
+}
+
+/* STATUS */
+.status-pill.completed {
+    background: rgba(34, 197, 94, 0.15);
+    color: #22c55e;
+}
+
+.status-pill.pending {
+    background: rgba(234, 179, 8, 0.15);
+    color: #facc15;
+}
+
+/* STATES */
+.orders-loading,
+.orders-empty {
+    text-align: center;
+    padding: 60px;
+    font-size: 15px;
+    opacity: 0.7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .items-column {
+        display: none;
+    }
+}

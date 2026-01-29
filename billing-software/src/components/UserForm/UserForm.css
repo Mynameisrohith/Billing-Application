@@ -1,0 +1,50 @@
+.user-form-wrapper {
+    padding: 16px;
+}
+
+.user-form-card {
+    background: #1e1e1e;
+    border-radius: 16px;
+    padding: 22px;
+    border: 1px solid #2f2f2f;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+}
+
+.user-form-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    color: #f0ad4e;
+}
+
+.user-form-header i {
+    font-size: 1.4rem;
+}
+
+.user-form-header h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.form-floating > .form-control {
+    background: #121212;
+    border: 1px solid #333;
+    color: #fff;
+}
+
+.form-floating > .form-control:focus {
+    background: #121212;
+    color: #fff;
+    border-color: #f0ad4e;
+    box-shadow: 0 0 0 3px rgba(240, 173, 78, 0.25);
+}
+
+.form-floating > label {
+    color: #aaa;
+}
+
+.user-submit-btn {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
